@@ -1,28 +1,31 @@
-.footer {
-  background-color: #f9f9f9;
-  padding: 40px 0;
-  border-top: 1px solid #eee;
-  text-align: center; /* Center content */
 
+
+.footer {
+  background-color: white; //используем переменные, если они есть
+  padding: 40px 0;
+  border-top: 1px solid var(--footer-border-color);
+  text-align: center; /* Center content */
 }
-.footer__box{
+
+.footer__box {
   display: flex;
   justify-content: space-between;
+  align-items: center; /* Vertically center items */
   padding: 29px;
 }
 
 .logo {
   font-size: 20px;
   font-weight: bold;
-  color: #333;
-  margin-bottom: 20px; /* Add space below the logo */
+  color: var(--logo-color);
+  margin-bottom: 0; /* Adjusted */
 }
 
 .links,
 .service {
-  display: inline-block;  /* Display links and service inline */
-  margin: 0 20px;      /* Add horizontal spacing */
-  vertical-align: top; /* Align to top */
+  /* display: inline-block; */ /* Remove inline-block */
+  margin: 0;  /* Remove horizontal spacing */
+  /* vertical-align: top; */ /* Remove vertical-align */
 }
 
 .list {
@@ -36,58 +39,89 @@
 
   a {
     text-decoration: none;
-    color: #555;
+    color: var(--text-color);
     font-size: 14px;
+
     &:hover {
-      color: #333;
+      color: var(--text-color-hover);
     }
   }
 }
 
 .language {
   ul {
-    display: inline-block;
+    /* display: inline-block; */ /* Remove inline-block */
     padding: 0;
     margin: 0;
     list-style: none;
+    display: flex; /* Use flexbox */
+  }
 
-    li {
-      display: inline-block;
-      margin-right: 10px;
-      &:last-child {
-        margin-right: 0;
-      }
+  li {
+    margin-right: 10px;
+
+    &:last-child {
+      margin-right: 0;
     }
+  }
 
-    a {
-      text-decoration: none;
-      color: #555;
-      font-size: 14px;
-      &:hover {
-        color: #333;
-      }
+  a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 14px;
+
+    &:hover {
+      color: var(--text-color-hover);
     }
   }
 }
 
 .social {
-  margin-top: 20px; /* Add some space before social icons */
+  margin-top: 0;  /* Adjusted */
+
   a {
     display: inline-block;
     margin: 0 10px;
   }
 
   .socialIcon {
-    width: 30px;  /* Adjust size as needed */
+    width: 30px;
     height: 30px;
   }
 }
-.bottom-component {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  background-color: #f0f0f0; /* Добавьте цвет фона для видимости */
-  padding: 10px; /* Добавьте отступы для красоты */
-  z-index: 100; /* Убедитесь, что он отображается поверх другого контента */
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .footer__box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .links,
+  .service,
+  .language,
+  .social {
+    margin: 20px 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer {
+    padding: 20px 0; /* Reduced padding */
+  }
+
+  .logo {
+    font-size: 18px;  /* Smaller logo */
+  }
+
+  .list a,
+  .language a {
+    font-size: 12px;  /* Smaller font */
+  }
+
+  .socialIcon {
+    width: 25px;  /* Smaller icons */
+    height: 25px;
+  }
 }

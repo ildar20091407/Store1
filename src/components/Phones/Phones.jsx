@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+ import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import s from './Phone.module.scss';
 import phone from '../../assets/images/iPhone-13-Pro-Max-silver-1000x1000 1.png';
@@ -8,6 +8,7 @@ import { useTranslation } from "react-i18next";
 import Swiper from 'swiper/bundle';  // Import Swiper
 import 'swiper/css/bundle'; // Import Swiper styles
 import { Navigation, Pagination } from 'swiper/modules'; // Import Navigation and Pagination modules
+
 Swiper.use([Navigation, Pagination]);// install Navigation and Pagination modules
 
 function Phones() {
@@ -76,15 +77,13 @@ function Phones() {
     <>
       <div className="bottom">
         <div className="bottom__box">
-          <p className="bottom__box-text">{t("Аксессуары для Iphone 13 Pro Max")}</p>
+          <p className="bottom__box-text">Аксессуары для 'iPhone 13 Pro Max'</p>
           <img src={phone} alt="iPhone 13 Pro Max" />
         </div>
       </div>
       <p className="products__nav-link">
         {t("Чехлы")}
-      </p>
-
-      {isMobile ? (
+      </p>{isMobile ? (
         <div className="swiper" ref={swiperRef}>
           <div className="swiper-wrapper">
             {filteredProducts.map(item => (
