@@ -1,0 +1,93 @@
+.footer {
+  background-color: #f9f9f9;
+  padding: 40px 0;
+  border-top: 1px solid #eee;
+  text-align: center; /* Center content */
+
+}
+.footer__box{
+  display: flex;
+  justify-content: space-between;
+  padding: 29px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px; /* Add space below the logo */
+}
+
+.links,
+.service {
+  display: inline-block;  /* Display links and service inline */
+  margin: 0 20px;      /* Add horizontal spacing */
+  vertical-align: top; /* Align to top */
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    margin-bottom: 10px;
+  }
+
+  a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    &:hover {
+      color: #333;
+    }
+  }
+}
+
+.language {
+  ul {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+
+    li {
+      display: inline-block;
+      margin-right: 10px;
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+
+    a {
+      text-decoration: none;
+      color: #555;
+      font-size: 14px;
+      &:hover {
+        color: #333;
+      }
+    }
+  }
+}
+
+.social {
+  margin-top: 20px; /* Add some space before social icons */
+  a {
+    display: inline-block;
+    margin: 0 10px;
+  }
+
+  .socialIcon {
+    width: 30px;  /* Adjust size as needed */
+    height: 30px;
+  }
+}
+.bottom-component {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #f0f0f0; /* Добавьте цвет фона для видимости */
+  padding: 10px; /* Добавьте отступы для красоты */
+  z-index: 100; /* Убедитесь, что он отображается поверх другого контента */
+}

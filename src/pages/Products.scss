@@ -1,0 +1,18 @@
+.products__nav-link{
+    margin-top: 45px;
+    margin-bottom: 20px;
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+color: #838383;
+}
+.Footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #eee; /* Добавьте цвет фона для видимости */
+  padding: 10px;
+  text-align: center;
+  z-index: 100; /* Убедитесь, что он отображается поверх другого контента */
+}
